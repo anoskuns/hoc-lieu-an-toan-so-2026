@@ -144,13 +144,9 @@ Chuyên đề **kỹ năng số & tổng kết chuỗi hoạt động**: khái n
 
 ---
 
-## Đóng góp & bản quyền (LISENCE)
-
-Bộ học liệu được xây dựng phục vụ hoạt động giáo dục kỹ năng số cho học sinh. Khi sử dụng lại, vui lòng ghi nguồn và giữ nguyên tinh thần nội dung. Mọi góp ý, chỉnh sửa xin gửi qua Issue/Pull Request trên GitHub.
-
 ## Tác giả & Bản quyền (LICENSE)
 
-* **Biên soạn & Thiết kế học liệu:** Trương Hoài Đức ([@anoskuns](https://github.com/anoskuns)) Sinh viên ngành Công nghệ Giáo dục, Trường Đại học Khoa học Tự nhiên, ĐHQG-HCM (HCMUS).
+* **Biên soạn & Thiết kế học liệu:**  **Trương Hoài Đức** ([@anoskuns](https://github.com/anoskuns)) Sinh viên ngành Công nghệ Giáo dục, Trường Đại học Khoa học Tự nhiên, ĐHQG-HCM (HCMUS).
 
 * **Năm phát hành:** 2026
 
