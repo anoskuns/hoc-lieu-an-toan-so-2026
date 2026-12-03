@@ -37,6 +37,8 @@ Bộ học liệu **Hoạt động nâng cao năng lực an toàn số** dành c
 │   ├── buoi-1-chay-tram-truy-tim-dau-vet-so.pptx
 │   ├── buoi-2-lop-hoc-an-toan-so.pptx
 │   └── buoi-3-lop-hoc-ky-nang-so.pptx
+|   └── bo-sung-phan-tich-hoat-dong-chay-tram.pptx
+|
 │
 ├── 03-noi-dung-tram-btc/           # Nội dung chi tiết từng trạm (dành cho Trưởng trạm)
 │   ├── tram-1-truy-vet-dang-nhap.docx
@@ -139,30 +141,6 @@ Chuyên đề **kỹ năng số & tổng kết chuỗi hoạt động**: khái n
 4. **Phát cho học sinh** Sổ tay + dữ liệu trạm trong `04-dao-cu-hoc-sinh/`.
 5. **Trình chiếu** bằng slide trong `02-slide/`.
 6. **Trang trí** bằng poster trong `05-an-pham/`.
-
----
-
-## Lưu ý kỹ thuật
-
-- **File lớn:** `02-slide/buoi-2-lop-hoc-an-toan-so.pptx` nặng ~151 MB, vượt giới hạn 100 MB/file của GitHub. Repo đã cấu hình **Git LFS** trong `.gitattributes`. Trước khi đẩy lên GitHub, chạy:
-  ```bash
-  git lfs install
-  git add .
-  git commit -m "Khoi tao bo hoc lieu Ky nang so 2026"
-  git push
-  ```
-  Nếu không dùng Git LFS, hãy nén/giảm dung lượng slide hoặc lưu trữ ngoài (Google Drive) và để link trong README.
-- Tên file dùng **ASCII không dấu, chữ thường, gạch nối** để tránh lỗi đường dẫn trên các nền tảng.
-- `_archive/` chứa bản cũ/trùng lặp, có thể bỏ qua hoặc xóa khi phát hành chính thức.
-
----
-
-## Ghi chú cần thống nhất trước khi in
-
-Một số số liệu giữa các tài liệu chưa khớp, nên rà soát lại:
-
-- **Trạm đặc biệt:** `02-noi-quy-va-quy-tac.docx` ghi mức **+20/−20/+20**, trong khi `03-barem-diem.xlsx` và `01-tong-quan-chay-tram.xlsx` ghi **+50/−50/+30**.
-- **Trạm 6:** barem cộng các ý được **40 điểm** (10 + 20 + 10) nhưng bảng tổng hợp ghi **/50**. Cần bổ sung hoặc điều chỉnh thang điểm.
 
 ---
 
